@@ -23,7 +23,7 @@ app.get('/index', (req, res) => {
 });
 
 app.get('/pageDetails', (req, res) => {
-    res.sendFile(path.join(__dirname, 'pageDetails.html')); // match filename exactly
+    res.sendFile(path.join(__dirname, 'pgDetails.html')); // match filename exactly
 });
 
 // Start the server
