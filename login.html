@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Nestalo Login</title>
+    <link rel="stylesheet" href="css/login.css">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+<body>
+<div class="login-wrapper">
+    <div class="login-card">
+        <div class="login-header">
+            <h1>Nestalo</h1>
+            <p>Find your perfect PG</p>
+        </div>
+        <form id="loginForm" class="login-form">
+            <div class="input-group">
+                <input type="text" id="username" placeholder="Username" data-testid="username" required>
+            </div>
+            <div class="input-group">
+                <input type="password" id="password" placeholder="Password" data-testid="password" required>
+            </div>
+            <button type="submit" id="loginBtn" data-testid="login-btn">Login</button>
+            <p id="loginMessage"></p>
+        </form>
+    </div>
+</div>
+<script src="js/login.js"></script>
+<!-- Bootstrap JS Bundle (includes Popper) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

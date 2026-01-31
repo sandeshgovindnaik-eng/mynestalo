@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "Green Residency",
+    "address": "123 Park Street",
+    "city": "Bangalore",
+    "rent": 8000,
+    "available": true,
+    "image": "images/Exterior-Shuru-Homestay_Manali.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Sunshine PG",
+    "address": "45 MG Road",
+    "city": "Bangalore",
+    "rent": 9000,
+    "available": false,
+    "image": "images/kerala.webp"
+  },
+  {
+    "id": 3,
+    "name": "Happy Nest",
+    "address": "22 Indiranagar",
+    "city": "Bangalore",
+    "rent": 7500,
+    "available": true,
+    "image": "images/I1.webp"
+  },
+  {
+    "id": 4,
+    "name": "Cozy Corner",
+    "address": "88 Whitefield",
+    "city": "Bangalore",
+    "rent": 8500,
+    "available": true,
+    "image": "images/I2.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Urban Stay",
+    "address": "77 Koramangala",
+    "city": "Bangalore",
+    "rent": 9500,
+    "available": false,
+    "image": "images/I3.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Viahnao",
+    "address": "66 nagavara",
+    "city": "Bangalore",
+    "rent": 9300,
+    "available": true,
+    "image": "images/I4.avif"
+  }
+]
