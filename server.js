@@ -2,31 +2,18 @@ const express = require('express');
 const path = require('path');
 const app = express();
 
-// Use the port Render assigns, fallback to 5500 for local testing
 const PORT = process.env.PORT || 5500;
 
-// Serve static files from the project root
-app.use(express.static(path.join(__dirname)));
+// 1️⃣ Redirect root '/' to /login
+app.get('/', (req, res) => res.redirect('/login'));
 
-// Redirect root URL '/' to login.html
-app.get('/', (req, res) => {
-    res.redirect('/login.html');
-});
+// 2️⃣ Routes for pages (before static middleware!)
+app.get('/login', (req, res) => res.sendFile(path.join(__dirname, 'login.html')));
+app.get('/pgDetails', (req, res) => res.sendFile(path.join(__dirname, 'pgDetails.html')));
+app.get('/index', (req, res) => res.sendFile(path.join(__dirname, 'index.html')));
 
-// Optional routes for direct access
-app.get('/login', (req, res) => {
-    res.sendFile(path.join(__dirname, 'login.html'));
-});
+// 3️⃣ Serve static files (CSS, JS, images) — after routes
+app.use(express.static(__dirname));
 
-app.get('/index', (req, res) => {
-    res.sendFile(path.join(__dirname, 'index.html'));
-});
-
-app.get('/pageDetails', (req, res) => {
-    res.sendFile(path.join(__dirname, 'pgDetails.html')); // match filename exactly
-});
-
-// Start the server
-app.listen(PORT, () => {
-    console.log(`Nestalo server running at http://localhost:${PORT}`);
-});
+// Start server
+app.listen(PORT, () => console.log(`Server running at http://localhost:${PORT}`));

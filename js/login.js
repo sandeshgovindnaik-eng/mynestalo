@@ -22,7 +22,7 @@ document.getElementById("loginForm").addEventListener("submit", function(e) {
 
         // Redirect to index.html after 1 second
         setTimeout(() => {
-            window.location.href = "http://localhost:5500/index.html";
+            window.location.href = "https://mynestalo.com/";
         }, 1000);
     } else {
         messageEl.style.color = "red";
